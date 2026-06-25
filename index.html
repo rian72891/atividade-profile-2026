@@ -1,0 +1,153 @@
+</body><!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosso perfil profissional</title>
+    <style>
+        /* Fundo da página e fonte padrão */
+        body {
+            background-color: #eef2f3;
+            font-family: 'Arial', sans-serif;
+            color: #333;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Cabeçalho bonitão com cor diferente */
+        header {
+            background-color: #34495e;
+            color: white;
+            width: 100%;
+            text-align: center;
+            padding: 25px 0;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 26px;
+        }
+
+        header p {
+            margin: 8px 0 0 0;
+            font-size: 14px;
+            color: #bdc3c7;
+        }
+
+        /* Container do conteúdo */
+        main {
+            max-width: 700px;
+            width: 90%;
+            margin: 20px 0;
+        }
+
+        /* Estilo das caixas de texto */
+        section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        /* Colocando uma borda de destaque no "Sobre Mim" */
+        .sobre-mim {
+            border-left: 6px solid #e67e22;
+        }
+
+        /* Lista de habilidades */
+        ul {
+            list-style-type: threedlightshadow;
+            padding-left: 20px;
+        }
+
+        ul li {
+            margin-bottom: 10px;
+            font-size: 15px;
+        }
+
+        /* Botão com efeito hover */
+        .btn-contato {
+            background-color: #e67e22;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+
+        /* O efeito quando passa o mouse por cima */
+        .btn-contato:hover {
+            background-color: #d35400;
+            transform: scale(1.05);
+        }
+
+        /* Rodapé com frase */
+        footer {
+            background-color: #34495e;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            width: 100%;
+            margin-top: auto;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Cabeçalho -->
+    <header>
+        <h1>Nosso Perfil Profissional</h1>
+        <p>Criado por: Rian e Juliander | 3º Ano do Ensino Médio</p>
+    </header>
+
+    <main>
+        <!-- 2. Sobre Mim -->
+        <section class="sobre-mim">
+            <h2>Sobre Nós</h2>
+            <p>E aí, suave? Sou aluno do 3º ano do ensino médio e estou naquela fase de correr atrás do prejuízo, focado em aprender tecnologia e desenvolvimento web. Atualmente, estou fazendo essa atividade pro Laboratório Web, tentando entender como o código funciona e me preparando pro que vem depois do terceirão.</p>
+        </section>
+
+        <!-- 3. Habilidades -->
+        <section>
+            <h2>No que nós somos bons</h2>
+            <ul>
+                <li>HTML (pelo menos as tags básicas eu domino)</li>
+                <li>CSS (deixar a página bonita sem quebrar tudo)</li>
+                <li>Informática básica e resolver tretas no PC</li>
+                <li>Trabalho em equipe (sobrevivendo aos trabalhos em grupo)</li>
+                <li>Redes de Computadores e internet</li>
+            </ul>
+        </section>
+
+        <!-- 4. Contato -->
+        <section>
+            <h2>Contato</h2>
+            <p><strong>Telefone:</strong> (31) 99236-0367</p>
+            <p><strong>Cidade:</strong> Coronel Fabriciano - MG</p>
+            <!-- Botão que chama as 2 linhas de JS -->
+            <button class="btn-contato" onclick="mandarAlerta()">cliq</button>
+        </section>
+    </main>
+
+    <!-- 5. Rodapé -->
+    <footer>
+        <p>"O terceirão passa rápido, mas o código a gente não esquece. Rumo à formatura!"</p>
+    </footer>
+
+    <!-- Duas linhas de JavaScript puro -->
+    <script>
+        function mandarAlerta() {
+            alert("Valeu pelo salve! Mensagem enviada com sucesso.");
+        }
+    </script>
+
+</body>
+</html>
+</html>
